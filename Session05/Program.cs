@@ -16,11 +16,18 @@ namespace Session05
             #endregion
             #region Question 2
             //-Q01. Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?Why ?
-            
-            Console.WriteLine(book.copiesInStock);
+
+            //Console.WriteLine(book.copiesInStock);
             //Yes, it compiles successfully because internal members are accessible from any class within the same assembly.
             //Since Book and Program belong to the same assembly, Main can access copiesInStock.
 
+            #endregion
+            #region Question 3
+            //-Q01. Add a public string Title; field to Book. Set it and print it from Main.
+            book.Title = "C# Basics";
+            Console.WriteLine(book.Title);
+
+            //It compiles successfully because Title is declared as public, which allows it to be accessed and modified from outside the Book class.
             #endregion
         }
     }

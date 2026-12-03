@@ -1,4 +1,5 @@
 ﻿using Session05.Models;
+using System.Drawing;
 using System.Security.AccessControl;
 
 namespace Session05
@@ -15,7 +16,7 @@ namespace Session05
             //This is an example of Encapsulation, which protects data from direct external access.
             #endregion
             #region Question 2
-            //-Q01. Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?Why ?
+            //-Q02. Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?Why ?
 
             //Console.WriteLine(book.copiesInStock);
             //Yes, it compiles successfully because internal members are accessible from any class within the same assembly.
@@ -23,11 +24,17 @@ namespace Session05
 
             #endregion
             #region Question 3
-            //-Q01. Add a public string Title; field to Book. Set it and print it from Main.
-            book.Title = "C# Basics";
-            Console.WriteLine(book.Title);
+            //-Q03. Add a public string Title; field to Book. Set it and print it from Main.
+            //book.Title = "C# Basics";
+            //Console.WriteLine(book.Title);
 
             //It compiles successfully because Title is declared as public, which allows it to be accessed and modified from outside the Book class.
+            #endregion
+            #region Question 4
+            //-Q04. Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it.
+
+            book.Genre = Genre.Science;
+            Console.WriteLine(book.Genre);
             #endregion
         }
     }

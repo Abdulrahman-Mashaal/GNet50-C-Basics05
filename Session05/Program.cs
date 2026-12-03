@@ -1,4 +1,5 @@
-﻿using Session05.Models;
+﻿using Microsoft.VisualBasic;
+using Session05.Models;
 using System.Drawing;
 using System.Security.AccessControl;
 
@@ -57,11 +58,23 @@ namespace Session05
 
             #endregion
             #region Question 8
-            //-Q0. Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
-            string genreText = "Science";
-            Genre genreValue = (Genre)Enum.Parse(typeof(Genre), genreText);
-            Console.WriteLine(genreValue);
-            #endregion  
+            //-Q8. Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
+            //string genreText = "Science";
+            //Genre genreValue = (Genre)Enum.Parse(typeof(Genre), genreText);
+            //Console.WriteLine(genreValue);
+            #endregion
+            #region Question 9
+            //-Q9. Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to attempt the conversion.Print "Unknown genre" if it fails.
+            string genreText2 = "Mystery";
+            if (Enum.TryParse(genreText2, out Genre genreValue2))
+            {
+                Console.WriteLine(genreValue2);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
+            #endregion
         }
     }
 }

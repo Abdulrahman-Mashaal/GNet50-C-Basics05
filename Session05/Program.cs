@@ -1,4 +1,5 @@
 ﻿using Session05.Models;
+using System.Security.AccessControl;
 
 namespace Session05
 {
@@ -9,9 +10,17 @@ namespace Session05
             #region Question 1
             //-Q01. Add a private string password = "secret"; field to a Book class. Try to print it from Main (outside the class). What happens, and why?
             Book book = new Book();
-            Console.WriteLine(book.password);
+            //Console.WriteLine(book.password);
             //When trying to access the private password field from Main, a compilation error occurs because private members can only be accessed within their containing class.
             //This is an example of Encapsulation, which protects data from direct external access.
+            #endregion
+            #region Question 2
+            //-Q01. Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile?Why ?
+            
+            Console.WriteLine(book.copiesInStock);
+            //Yes, it compiles successfully because internal members are accessible from any class within the same assembly.
+            //Since Book and Program belong to the same assembly, Main can access copiesInStock.
+
             #endregion
         }
     }

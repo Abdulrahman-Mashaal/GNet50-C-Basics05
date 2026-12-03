@@ -52,10 +52,16 @@ namespace Session05
             #region Question 7
             //-Q07. Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
 
-            Genre genre = Genre.Fiction;
-            Console.WriteLine(genre.ToString());
+            //Genre genre = Genre.Fiction;
+            //Console.WriteLine(genre.ToString());
 
             #endregion
+            #region Question 8
+            //-Q0. Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
+            string genreText = "Science";
+            Genre genreValue = (Genre)Enum.Parse(typeof(Genre), genreText);
+            Console.WriteLine(genreValue);
+            #endregion  
         }
     }
 }
